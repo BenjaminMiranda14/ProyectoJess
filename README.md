@@ -1,27 +1,6 @@
 # Jess Creaciones
 
 Sitio web de sublimaje y estampados personalizados.
-
-## Cómo usar
-
-1. Instalar dependencias:
-   ```
-   npm install
-   ```
-
-2. Iniciar en desarrollo:
-   ```
-   npm run dev
-   ```
-
-3. Abrir en el navegador: http://localhost:5173
-
-## Panel Admin
-
-- URL: http://localhost:5173/admin
-- Usuario: admin
-- Contraseña: jess2025
-
 ## Estructura del proyecto
 
 ```
@@ -45,8 +24,4 @@ src/
 ├── App.tsx           # Rutas principales
 ├── main.tsx          # Punto de entrada
 └── index.css         # Estilos globales
-```
-
-## Para agregar/editar productos
-
-Editá el archivo `src/lib/store.ts` y modificá el array `INITIAL_PRODUCTS`.
+`
